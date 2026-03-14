@@ -1,0 +1,4 @@
+id=filesystem
+name=Filesystem Support for EROFS
+author=DaniHasReal
+description=Replaces fstab with a custom one to mount partitions as erofs.

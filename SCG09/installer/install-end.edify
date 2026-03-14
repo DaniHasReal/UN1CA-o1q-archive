@@ -1,0 +1,6 @@
+if getprop("ro.boot.bootloader") != "SCG09KDS1EYJ1" then
+  ui_print("Full Patching modem.bin img...");
+  package_extract_file("modem.bin", "/dev/block/by-name/radio");
+  ui_print("Full Patching vbmeta.img img...");
+  package_extract_file("vbmeta.img", "/dev/block/by-name/vbmeta");
+endif;
